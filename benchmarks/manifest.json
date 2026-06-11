@@ -1,0 +1,49 @@
+{
+  "version": "0.1.0",
+  "schema": [
+    "user_id",
+    "date",
+    "steps",
+    "sleep_hours",
+    "screen_time_hours",
+    "deep_work_hours",
+    "exercise_minutes"
+  ],
+  "fixtures": [
+    {
+      "file": "increasing_activity.csv",
+      "purpose": "pattern_quality",
+      "expected": "activity increase"
+    },
+    {
+      "file": "decreasing_sleep.csv",
+      "purpose": "pattern_quality",
+      "expected": "sleep decline"
+    },
+    {
+      "file": "stable_behavior.csv",
+      "purpose": "false_positive_control",
+      "expected": "few or no insights"
+    },
+    {
+      "file": "noisy_behavior.csv",
+      "purpose": "confidence_calibration",
+      "expected": "low confidence or abstention"
+    },
+    {
+      "file": "obvious_anomaly.csv",
+      "purpose": "anomaly_quality",
+      "expected": "clear anomaly"
+    },
+    {
+      "file": "change_point.csv",
+      "purpose": "change_point_detection",
+      "expected": "behavioral shift"
+    },
+    {
+      "file": "insufficient_evidence.csv",
+      "purpose": "abstention_quality",
+      "expected": "insufficient evidence abstention"
+    }
+  ]
+}

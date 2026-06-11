@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+.vscode/
+.idea/
+
+report.json
+traces.jsonl
+benchmark_report.json
+
+user_report_*.json
+user_report_*.md
+
+.DS_Store
+Thumbs.db
